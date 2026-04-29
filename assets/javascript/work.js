@@ -1,11 +1,12 @@
-// 4
+// 5
 
-let LIMIT_NUMBER_FOR_OUTPUT = 50;
+let symbol = "*";
+let sizeTriangle = Number(prompt("Введите в цифрах размер треугольника:"));
+let line = "";
+let number_of_lines = 1;
 
-for (
-  let number_for_output = 10;
-  number_for_output <= LIMIT_NUMBER_FOR_OUTPUT;
-  number_for_output += 5
-) {
-  console.log(number_for_output);
+while (number_of_lines <= sizeTriangle) {
+  line = line + symbol;
+  number_of_lines++;
+  console.log(line);
 }
