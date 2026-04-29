@@ -1,12 +1,12 @@
+// 3
 
-// 2
+let LIMIT_NUMBER = 100;
+let number = 1;
+let sum = 0;
 
-const SAVED_USER_PASSWORD = "qwe";
-
-let inputPasswordUser = prompt("Введите пароль:");
-
-while (inputPasswordUser !== SAVED_USER_PASSWORD) {
-  inputPasswordUser = prompt("Введите пароль:");
+while (number <= LIMIT_NUMBER) {
+  sum = sum + number;
+  number++;
 }
 
-console.log("Вы успешно ввошли в систему!");
+console.log(sum);
