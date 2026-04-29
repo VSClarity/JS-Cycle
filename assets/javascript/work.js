@@ -1,12 +1,11 @@
-// 3
+// 4
 
-let LIMIT_NUMBER = 100;
-let number = 1;
-let sum = 0;
+let LIMIT_NUMBER_FOR_OUTPUT = 50;
 
-while (number <= LIMIT_NUMBER) {
-  sum = sum + number;
-  number++;
+for (
+  let number_for_output = 10;
+  number_for_output <= LIMIT_NUMBER_FOR_OUTPUT;
+  number_for_output += 5
+) {
+  console.log(number_for_output);
 }
-
-console.log(sum);
