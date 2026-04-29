@@ -1,12 +1,12 @@
-// 1
 
-let cycleNumCount = 1;
-let TOTAL_QUANTITY_CYCLE = 10;
+// 2
 
-while (cycleNumCount <= TOTAL_QUANTITY_CYCLE) {
-  if (cycleNumCount % 2 === 0) {
-    console.log(cycleNumCount);
-  }
-  cycleNumCount++;
+const SAVED_USER_PASSWORD = "qwe";
+
+let inputPasswordUser = prompt("Введите пароль:");
+
+while (inputPasswordUser !== SAVED_USER_PASSWORD) {
+  inputPasswordUser = prompt("Введите пароль:");
 }
 
+console.log("Вы успешно ввошли в систему!");
