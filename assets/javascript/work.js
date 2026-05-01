@@ -1,3 +1,65 @@
+// 1
+
+let cycleNumCount = 1;
+let TOTAL_QUANTITY_CYCLE = 10;
+
+while (cycleNumCount <= TOTAL_QUANTITY_CYCLE) {
+  if (cycleNumCount % 2 === 0) {
+    console.log(cycleNumCount);
+  }
+  cycleNumCount++;
+}
+
+// 2
+
+const SAVED_USER_PASSWORD = "qwe";
+
+let inputPasswordUser = prompt("Введите пароль:");
+
+while (inputPasswordUser !== SAVED_USER_PASSWORD) {
+  inputPasswordUser = prompt("Введите пароль:");
+}
+
+console.log("Вы успешно ввошли в систему!");
+
+// 3
+
+let LIMIT_NUMBER = 100;
+let number = 1;
+let sum = 0;
+
+while (number <= LIMIT_NUMBER) {
+  sum = sum + number;
+  number++;
+}
+
+console.log(sum);
+
+// 4
+
+let LIMIT_NUMBER_FOR_OUTPUT = 50;
+
+for (
+  let number_for_output = 10;
+  number_for_output <= LIMIT_NUMBER_FOR_OUTPUT;
+  number_for_output += 5
+) {
+  console.log(number_for_output);
+}
+
+// 5
+
+let symbol = "*";
+let sizeTriangle = Number(prompt("Введите в цифрах размер треугольника:"));
+let line = "";
+let number_of_lines = 1;
+
+while (number_of_lines <= sizeTriangle) {
+  line = line + symbol;
+  number_of_lines++;
+  console.log(line);
+}
+
 // 6
 
 let symbol_2 = "*";
