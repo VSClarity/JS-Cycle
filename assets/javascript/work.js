@@ -51,13 +51,18 @@ for (
 
 let symbol = "*";
 let sizeTriangle = Number(prompt("Введите в цифрах размер треугольника:"));
-let line = "";
-let number_of_lines = 1;
 
-while (number_of_lines <= sizeTriangle) {
-  line = line + symbol;
-  number_of_lines++;
-  console.log(line);
+if (sizeTriangle > 0) {
+  let line = "";
+  let number_of_lines = 1;
+
+  while (number_of_lines <= sizeTriangle) {
+    line = line + symbol;
+    console.log(line);
+    number_of_lines++;
+  }
+} else {
+  alert("Введите корректное число больше 0");
 }
 
 // 6
